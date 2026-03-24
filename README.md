@@ -29,7 +29,7 @@ EMA (Exponential Moving Average) and MACD (Moving Average Convergence Divergence
   - Calculates 13-period and 30-period EMAs
   - Uses Alpaca historical data client for 60-day lookback
   - Paper trading client integration
-- **Data Range:** 60 days of historical data
+- **Data Range:** 60 days of historical dataa
 - **Timeframe:** 15-minute bars
 
 #### **ertt.py**
